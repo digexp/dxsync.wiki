@@ -23,3 +23,8 @@ After you initialize the theme, run the following command in the directory that 
      `dxsync pull`
 
 ### Pushing files to your server
+This command initiates a one-time push, or upload, to the server from your workstation. Remote changes are overwritten.
+### Procedure
+After you initialize the theme, run the following command in the directory that you initialized: 
+
+     `dxsync push`
