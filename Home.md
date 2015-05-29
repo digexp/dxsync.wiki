@@ -1,1 +1,1 @@
-Welcome to the dxsync wiki!
+Welcome to the documentation for Digital Experience File Sync. Find information about how to install, initialize, troubleshoot and use Digital Experience File Sync.
