@@ -10,3 +10,4 @@ To synchronize and edit your theme in real time, run the dxsync run command, whi
 
      `dxsync run`
 2. Edit your theme in your local directory.
+3. When you are finished editing, close the command line session.
